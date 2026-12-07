@@ -594,4 +594,8 @@ Feel free to explore the solutions and provide suggestions for improvement.
 | [1907-count-salary-categories](https://github.com/Malathi231/LeetCode/tree/main/1907-count-salary-categories/) | Medium |
 | [1934-confirmation-rate](https://github.com/Malathi231/LeetCode/tree/main/1934-confirmation-rate/) | Medium |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Malathi231/LeetCode/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Malathi231/LeetCode/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
