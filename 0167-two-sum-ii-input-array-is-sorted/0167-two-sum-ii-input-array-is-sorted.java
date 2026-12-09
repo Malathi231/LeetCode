@@ -1,15 +1,20 @@
 class Solution {
-    public int[] twoSum(int[] nums, int target) {
-        int n=nums.length;
-        int s=0,e=n-1;
-        while(s<e){
-            int sum=nums[s]+nums[e];
-            if(sum==target)
-                return new int[]{s+1,e+1};
-            else if(sum<target)
-                s++;
-            else
-                e--;
+    public int[] twoSum(int[] numbers, int target) {
+        int left=0;
+        int right=numbers.length-1;
+        
+        while(left<right){
+            int sum=numbers[left]+numbers[right];
+            if(sum==target){
+                return new int[] {left+1,right+1};
+
+            }
+            else if(sum<target){
+                left++;
+            }
+            else{
+            right--;
+            }
         }
         return new int[]{-1,-1};
     }
