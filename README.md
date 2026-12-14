@@ -634,6 +634,7 @@ Feel free to explore the solutions and provide suggestions for improvement.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Malathi231/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
+| [0202-happy-number](https://github.com/Malathi231/LeetCode/tree/main/0202-happy-number/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
