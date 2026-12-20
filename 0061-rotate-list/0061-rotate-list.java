@@ -8,43 +8,45 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
+
 class Solution {
     public ListNode rotateRight(ListNode head, int k) {
 
-        if (head == null || head.next == null || k == 0) {
+        if (head == null || head.next == null) {
             return head;
         }
 
-        // Find length
-        int length = 0;
-        ListNode temp = head;
+        // Step 1: Find length
+        ListNode curr = head;
+        int length = 1;
 
-        while (temp != null) {
+        while (curr.next != null) {
+            curr = curr.next;
             length++;
-            temp = temp.next;
         }
 
+        // Step 2: Reduce unnecessary rotations
         k = k % length;
 
-        while (k > 0) {
-
-            ListNode prev = null;
-            ListNode curr = head;
-
-            // Reach the last node
-            while (curr.next != null) {
-                prev = curr;
-                curr = curr.next;
-            }
-
-            // Move last node to front
-            prev.next = null;
-            curr.next = head;
-            head = curr;
-
-            k--;
+        if (k == 0) {
+            return head;
         }
 
-        return head;
+        // Step 3: Make the list circular
+        curr.next = head;
+
+        // Step 4: Find new last node
+        int steps = length - k - 1;
+        ListNode newLast = head;
+
+        for (int i = 0; i < steps; i++) {
+            newLast = newLast.next;
+        }
+
+        // Step 5: Find new head and break the circle
+        ListNode newHead = newLast.next;
+        newLast.next = null;
+
+        return newHead;
     }
 }
