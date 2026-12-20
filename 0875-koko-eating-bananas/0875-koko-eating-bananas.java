@@ -1,45 +1,39 @@
+
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
 
+        // Step 1: Find the maximum pile
         int max = 0;
 
         for (int i = 0; i < piles.length; i++) {
-            if (piles[i] > max) {
-                max = piles[i];
-            }
+            max = Math.max(max, piles[i]);
         }
 
-        int s = 1;
-        int e = max;
+        // Step 2: Set Binary Search boundaries
+        int left = 1;
+        int right = max;
 
-        while (s < e) {
+        // Step 3: Binary Search
+        while (left <= right) {
 
-            int mid = s + (e - s) / 2;
+            int mid = left + (right - left) / 2;
 
-            if (isPossible(piles, mid, h)) {
-                e = mid;
+            // Step 4: Calculate total hours
+            long totalHours = 0;
+
+            for (int i = 0; i < piles.length; i++) {
+                totalHours += (piles[i] + (long) mid - 1) / mid;
+            }
+
+            // Step 5: Check whether Koko can finish
+            if (totalHours <= h) {
+                right = mid - 1;
             } else {
-                s = mid + 1;
+                left = mid + 1;
             }
         }
 
-        return s;
-    }
-
-    boolean isPossible(int[] piles, int speed, int h) {
-
-        long hours = 0;
-
-        for (int i = 0; i < piles.length; i++) {
-
-            // ceil(piles[i] / speed)
-            hours += (piles[i] + speed - 1) / speed;
-
-            if (hours > h) {
-                return false;
-            }
-        }
-
-        return true;
+        // Step 6: Return minimum possible speed
+        return left;
     }
 }
