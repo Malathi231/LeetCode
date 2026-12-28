@@ -298,6 +298,7 @@ Feel free to explore the solutions and provide suggestions for improvement.
 | [0647-palindromic-substrings](https://github.com/Malathi231/LeetCode/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/Malathi231/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [1668-maximum-repeating-substring](https://github.com/Malathi231/LeetCode/tree/master/1668-maximum-repeating-substring) |
+| [2351-first-letter-to-appear-twice](https://github.com/Malathi231/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -328,6 +329,7 @@ Feel free to explore the solutions and provide suggestions for improvement.
 | [0645-set-mismatch](https://github.com/Malathi231/LeetCode/tree/master/0645-set-mismatch) |
 | [0904-fruit-into-baskets](https://github.com/Malathi231/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Malathi231/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2351-first-letter-to-appear-twice](https://github.com/Malathi231/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Malathi231/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -339,6 +341,7 @@ Feel free to explore the solutions and provide suggestions for improvement.
 | [0287-find-the-duplicate-number](https://github.com/Malathi231/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/Malathi231/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0645-set-mismatch](https://github.com/Malathi231/LeetCode/tree/master/0645-set-mismatch) |
+| [2351-first-letter-to-appear-twice](https://github.com/Malathi231/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -483,6 +486,7 @@ Feel free to explore the solutions and provide suggestions for improvement.
 | [0169-majority-element](https://github.com/Malathi231/LeetCode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/Malathi231/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Malathi231/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2351-first-letter-to-appear-twice](https://github.com/Malathi231/LeetCode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
